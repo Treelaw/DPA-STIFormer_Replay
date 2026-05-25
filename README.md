@@ -5,3 +5,4 @@
 - 见文件summary.json。
 ## 回测绘制收益曲线
 - 参见 equity_curve.png。
+![](equity_curve.png)
